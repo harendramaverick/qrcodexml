@@ -28,4 +28,26 @@
     <string name="ticket_details">Today, 10:45 AM · Zone 1-3</string>
     <string name="view_ticket">View Ticket</string>
     <string name="view_full_history">View Full History</string>
+    <string name="profile_title">Profile</string>
+    <string name="alex_johnson">Alex Johnson</string>
+    <string name="frequent_commuter">Frequent Commuter</string>
+    <string name="personal_information">Personal Information</string>
+    <string name="payment_methods">Payment Methods</string>
+    <string name="trip_statistics">Trip Statistics</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="security_password">Security &amp; Password</string>
+    <string name="support">Support</string>
+    <string name="logout">Logout</string>
+    <string name="metropass_version">MetroPass iOS v2.4.1</string>
+    <string name="back_button_description">Back button</string>
+    <string name="profile_image_description">Profile image</string>
+    <string name="edit_icon_description">Edit icon</string>
+    <string name="personal_information_icon_description">Personal information icon</string>
+    <string name="payment_methods_icon_description">Payment methods icon</string>
+    <string name="trip_statistics_icon_description">Trip statistics icon</string>
+    <string name="notification_settings_icon_description">Notification settings icon</string>
+    <string name="security_password_icon_description">Security and password icon</string>
+    <string name="support_icon_description">Support icon</string>
+    <string name="chevron_right_description">Chevron right</string>
+    <string name="logout_icon_description">Logout icon</string>
 </resources>
