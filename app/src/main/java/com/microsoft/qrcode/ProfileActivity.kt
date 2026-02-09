@@ -18,7 +18,7 @@ class ProfileActivity : AppCompatActivity() {
 
         // Logout
         findViewById<LinearLayout>(R.id.btnLogout).setOnClickListener {
-            // TODO: handle logout
+            finish()
         }
     }
 }

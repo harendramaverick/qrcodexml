@@ -1,3 +1,19 @@
 <resources>
     <string name="app_name">qrcode</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="available_balance">Available Balance</string>
+    <string name="balance_amount">$25.50</string>
+    <string name="top_up">Top Up</string>
+    <string name="book_qr_ticket">Book QR Ticket</string>
+    <string name="source_station">SOURCE STATION</string>
+    <string name="central_station">Central Station</string>
+    <string name="destination_station">DESTINATION STATION</string>
+    <string name="enter_destination">Enter destination</string>
+    <string name="recent_destinations">Recent Destinations</string>
+    <string name="airport_terminal_1">Airport Terminal 1</string>
+    <string name="last_visited_2_days_ago">Last visited 2 days ago</string>
+    <string name="select">Select</string>
+    <string name="downtown_heights">Downtown Heights</string>
+    <string name="frequently_visited">Frequently visited</string>
+    <string name="view_full_map">View Full Map</string>
 </resources>

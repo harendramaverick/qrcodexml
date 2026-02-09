@@ -1,5 +1,6 @@
 package com.microsoft.qrcode
 
+import android.content.Intent
 import android.os.Bundle
 import android.text.InputType
 import android.widget.Button
@@ -40,7 +41,7 @@ class MainActivity : AppCompatActivity() {
         // Login button
         loginButton.setOnClickListener {
             // TODO: Validate input & login
-            // startActivity(Intent(this, DashboardActivity::class.java))
+            startActivity(Intent(this, DashboardActivity::class.java))
         }
         // Forgot password
         forgotPasswordText.setOnClickListener {

@@ -12,7 +12,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Qrcode">
         <activity
-            android:name=".ProfileActivity"
+            android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -21,7 +21,10 @@
             </intent-filter>
         </activity>
         <activity
-            android:name=".MainActivity"
+            android:name=".DashboardActivity"
+            android:exported="true"/>
+        <activity
+            android:name=".ProfileActivity"
             android:exported="true"/>
 
     </application>
