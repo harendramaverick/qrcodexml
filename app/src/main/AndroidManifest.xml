@@ -26,6 +26,12 @@
         <activity
             android:name=".ProfileActivity"
             android:exported="true"/>
+        <activity
+            android:name=".TripHistoryActivity"
+            android:exported="true"/>
+        <activity
+            android:name=".ActiveTicketActivity"
+            android:exported="true"/>
 
     </application>
 

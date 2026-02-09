@@ -16,4 +16,16 @@
     <string name="downtown_heights">Downtown Heights</string>
     <string name="frequently_visited">Frequently visited</string>
     <string name="view_full_map">View Full Map</string>
+    <string name="trip_history">Trip History</string>
+    <string name="last_10_metro_trips">LAST 10 METRO TRIPS</string>
+    <string name="showing_last_10_trips">Showing last 10 trips. Visit our website for full history.</string>
+    <string name="view_full_statement">View Full Statement</string>
+    <string name="calendar">Calendar</string>
+    <string name="tickets">Tickets</string>
+    <string name="current_journey">CURRENT JOURNEY</string>
+    <string name="active">ACTIVE</string>
+    <string name="central_to_airport">Central Station to Airport T3</string>
+    <string name="ticket_details">Today, 10:45 AM · Zone 1-3</string>
+    <string name="view_ticket">View Ticket</string>
+    <string name="view_full_history">View Full History</string>
 </resources>
